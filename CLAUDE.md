@@ -1,5 +1,15 @@
 # Agent Instructions
 
+## Deployment Workflow
+
+This repo is `keneudeji/OLS-test-website` on GitHub, connected to Vercel for auto-deploy: **every push to `main` goes live.**
+
+- Default to local-only work. Test changes with the local dev server (`.claude/launch.json` → `ols-site`, or the `run` skill) — never commit or push automatically.
+- Only run `git add` / `git commit` / `git push` when I explicitly say to commit or push (e.g. "push this", "commit that", "ship it"). Finishing a code change is not, by itself, permission to push.
+- When I do say to push, it's fine to stage, commit, and push in one go without re-confirming each step — the explicit instruction covers the whole sync.
+
+## The WAT Architecture
+
 You're working inside the **WAT framework** (Workflows, Agents, Tools). This architecture separates concerns so that probabilistic AI handles reasoning while deterministic code handles execution. That separation is what makes this system reliable.
 
 ## The WAT Architecture
