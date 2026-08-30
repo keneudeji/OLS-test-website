@@ -522,7 +522,7 @@ h1, h2, h3{
 }
 .testimonial-person div{ text-align: left; }
 .testimonial-person strong{ display: block; font-size: 0.95rem; color: var(--deep-blue); }
-.testimonial-person span{ font-size: 0.84rem; color: var(--gray); }
+.testimonial-person div span{ font-size: 0.84rem; color: var(--gray); }
 
 /* ==========================================================================
    FAQ
